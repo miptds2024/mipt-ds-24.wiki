@@ -17,4 +17,9 @@
 
 # Ресурсы
 
+Наши ресурсы:
+- [Yandex Disk](https://disk.yandex.ru/client/disk/МФТИ%20НОД%202024)
+
+
+
 # Прочее
