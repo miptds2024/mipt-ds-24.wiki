@@ -11,6 +11,8 @@
 
 # [Дисциплины](https://github.com/miptds2024/mipt-ds-24/wiki/Дисциплины)
 
+[Дисциплины](https://github.com/miptds2024/mipt-ds-24/wiki/Дисциплины)
+
 # ВКР и проектный практикум
 
 # Ресурсы
